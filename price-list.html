@@ -12,17 +12,36 @@
 
 	<style> 
 	body {
-  font-family: "Plaster", system-ui;	}
-	  
-h1{
+    font-family: "Plaster", system-ui;
+    animation: backgroundLoop 5s ease-in-out infinite;
+}
+table {
+	color: rgb(255, 255, 255);
+	text-shadow: 0 0 5px rgb(255, 255, 255);
+}
+@keyframes backgroundLoop {
+    0% {
+        background-color: blue;
+    }
+	25% {
+		background-color: blueviolet;
+	}
+    50% {
+        background-color: magenta;
+    }
 
+    100% {
+        background-color: blue;
+    }
 }
-h2{
-}
+  body { 
+	background-color: red;}
 
 #machin{
 	transform: rotate(90deg) translatey(-90vw);
 	transform-origin: 0% 100%;
+	
+	
 }
 #revolt{
 	transform: rotate(100deg) translatey(-90vw);
@@ -52,7 +71,53 @@ h2{
 	transform: rotate(160deg) translatey(-90vw);
 	transform-origin: 0% 100%;
 }
+h1 {
+    animation: colorLoop 3s linear infinite;
+}
 
+@keyframes colorLoop {
+    0% {
+        color: red;
+    }
+	25% {
+		color: yellow;
+	}
+
+    50% {
+        color: rgb(0, 255, 13);
+    }
+
+    75% {
+        color: blue;
+    }
+	100% {
+		color: red;
+	}
+}
+
+h1 {
+    animation: colorLoop 3s linear infinite;
+}
+
+@keyframes colorLoop {
+    0% {
+        color: red;
+    }
+	25% {
+		color: yellow;
+	}
+
+    50% {
+        color: rgb(0, 255, 13);
+    }
+
+    75% {
+        color: blue;
+    }
+	100% {
+		color: red;
+	}
+}
 	</style>
 
 
@@ -65,8 +130,7 @@ h2{
 	<h1 id="oj">Price List </h1>
 	<h1 id="zu">Price List </h1>
 	<h1 id="wa">Price List </h1>
-	<h1>
-		Price List 
+		
 	</h1>
 	<table>
 		<tr>
