@@ -19,3 +19,83 @@ img {max-width: 100%;}
 	grid-template-rows: 1fr;
 	gap:1rem;
 }
+
+		/* PAGE GENERALE */
+
+body {
+    font-family: Helvetica, sans-serif;
+}
+
+/* TITRE */
+
+h1 {
+    text-align: center;
+}
+
+/* TABLEAU */
+
+td {
+    padding: 8px;
+}
+
+/* anim */
+
+td span {
+    display: inline-block;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    transform-origin: left center;
+}
+
+
+
+.comic:hover {
+    font-family: "Comic Relief", cursive;
+    transform: scale(3);
+}
+
+.papyrus:hover {
+    font-family: "Uncial Antiqua", cursive;
+    transform: scale(3);
+}
+
+.jokerman:hover {
+    font-family: "Ranchers", cursive;
+    transform: scale(3);
+}
+
+.lobster:hover {
+    font-family: "Lobster", cursive;
+    transform: scale(3);
+}
+
+.times:hover {
+    font-family: "Times New Roman", serif;
+    transform: scale(3);
+}
+
+.copperplate:hover {
+    font-family: "Cinzel", serif;
+    transform: scale(3);
+}
+
+.brush:hover {
+    font-family: "Babylonica", cursive;
+    transform: scale(3);
+}
+
+
+
+
+.censored {
+    background-color: black;
+    color: black;
+    cursor: pointer;
+}
+
+
+
+.censored:hover {
+    background-color: transparent;
+    color: inherit;
+}
