@@ -99,3 +99,60 @@ td span {
     background-color: transparent;
     color: inherit;
 }
+
+
+
+/* TRANSITION DU FOND */
+
+body {
+    background-color: #ffffff;
+    transition: background-color 0.7s ease;
+}
+
+/* ICEBERG EFFECT */
+
+body:has(.principle-1:hover) {
+    background-color: #ffffff;
+}
+
+body:has(.principle-2:hover) {
+    background-color: #ffffff;
+}
+
+body:has(.principle-3:hover) {
+    background-color: #b5e2fa;
+}
+
+body:has(.principle-4:hover) {
+    background-color: #b5e2fa;
+}
+
+body:has(.principle-5:hover) {
+    background-color: #6eafd4;
+}
+
+body:has(.principle-6:hover) {
+    background-color: #6eafd4;
+}
+
+body:has(.principle-7:hover) {
+    background-color: #286b96;
+}
+
+body:has(.principle-8:hover) {
+    background-color: #286b96;
+}
+
+body:has(.principle-9:hover) {
+    background-color: #103554;
+}
+
+body:has(.principle-10:hover) {
+    background-color: #103554;
+}
+
+
+article {
+    transition: color 0.5s ease;
+}
+
